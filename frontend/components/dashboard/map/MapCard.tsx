@@ -1,6 +1,13 @@
+"use client";
+import dynamic from "next/dynamic";
+
+const InteractiveMap = dynamic(() => import("./InteractiveMap"), {
+  ssr: false,
+});
+
 export default function MapCard() {
   return (
-    <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-sm h-full">
+    <div className="h-full rounded-2xl border border-slate-200 bg-white p-6 shadow-sm">
       <div className="mb-4">
         <h2 className="text-xl font-semibold text-slate-900">
           Constituency Map
@@ -11,10 +18,8 @@ export default function MapCard() {
         </p>
       </div>
 
-      <div className="flex h-[520px] items-center justify-center rounded-xl border border-dashed border-slate-300 bg-slate-50">
-        <p className="text-slate-400">
-          Interactive Google Map will appear here
-        </p>
+      <div className="overflow-hidden rounded-xl">
+        <InteractiveMap />
       </div>
     </div>
   );
