@@ -1,4 +1,5 @@
 "use client";
+
 import dynamic from "next/dynamic";
 
 const InteractiveMap = dynamic(() => import("./InteractiveMap"), {
@@ -18,7 +19,7 @@ export default function MapCard() {
         </p>
       </div>
 
-      <div className="overflow-hidden rounded-xl">
+      <div className="min-h-[420px] overflow-hidden rounded-xl">
         <InteractiveMap />
       </div>
     </div>

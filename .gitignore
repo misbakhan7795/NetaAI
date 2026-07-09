@@ -18,7 +18,9 @@ __pycache__/
 # ==========================
 .env
 .env.local
-
+.env.*
+!.env.example
+frontend/.env.local
 # ==========================
 # Logs
 # ==========================

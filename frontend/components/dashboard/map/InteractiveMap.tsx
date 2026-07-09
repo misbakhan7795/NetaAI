@@ -26,10 +26,8 @@ export default function InteractiveMap() {
     <MapContainer
       center={[12.9716, 77.5946]}
       zoom={12}
-      style={{
-        height: "520px",
-        width: "100%",
-      }}
+      className="h-[420px] w-full rounded-xl"
+      scrollWheelZoom={false}
     >
       <TileLayer
         attribution="&copy; OpenStreetMap contributors"
@@ -37,7 +35,11 @@ export default function InteractiveMap() {
       />
 
       {hotspots.map((spot, index) => (
-        <Marker key={index} position={spot.position} icon={icon}>
+        <Marker
+          key={index}
+          position={spot.position}
+          icon={icon}
+        >
           <Popup>{spot.name}</Popup>
         </Marker>
       ))}
