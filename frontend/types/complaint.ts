@@ -1,9 +1,9 @@
 export interface Complaint {
   id?: string;
 
-  title: string;
+  report: string;
 
-  description: string;
+  summary: string;
 
   category:
     | "Roads"
@@ -12,15 +12,22 @@ export interface Complaint {
     | "Healthcare"
     | "Electricity"
     | "Sanitation"
+    | "Public Safety"
     | "Other";
-
-  ward: string;
 
   priority: "Low" | "Medium" | "High";
 
-  citizenName?: string;
+  department: string;
+
+  location: string;
+
+  latitude?: number;
+
+  longitude?: number;
 
   imageUrl?: string;
+
+  citizenName?: string;
 
   status: "Pending" | "In Progress" | "Resolved";
 
