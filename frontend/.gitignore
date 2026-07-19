@@ -39,3 +39,32 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+# ==========================
+# RAG / AI Artifacts
+# ==========================
+
+# Vector indexes
+rag/indexes/*
+!rag/indexes/.gitkeep
+
+# Generated embeddings
+rag/embeddings/*
+!rag/embeddings/.gitkeep
+
+# Large ML files
+*.faiss
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.parquet
+*.h5
+*.ckpt
+*.bin
+*.onnx
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets (optional)
+data/raw/
